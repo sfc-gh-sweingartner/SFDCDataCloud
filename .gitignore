@@ -1,0 +1,74 @@
+# Secrets and credentials - NEVER commit these!
+.secrets/
+*.env
+*_credentials.*
+*_password.*
+*_passphrase.*
+
+# Private keys and certificates
+*.p8
+*.pem
+*.key
+*.crt
+*.pfx
+
+# Environment-specific configuration
+.env.local
+.env.development
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Snowflake query results
+*.csv
+*.tsv
+query_result_*
+
+# Backup files
+*.bak
+*.backup
+
+# Any files containing "secret", "password", "key", or "credential" in the name
+*secret*
+*password*
+*credential*
+*passphrase*
+!*template*
+!README*
+!*.md
